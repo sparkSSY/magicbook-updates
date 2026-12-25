@@ -14,7 +14,7 @@
           "buildVersion": "142",
           "date": "2026-12-25",
           "localizedDescription": "仅更新版本号，用于测试 AltStore 更新；功能不变。",
-          "downloadURL": "https://raw.githubusercontent.com/sparkSSY/magicbook-updates/main/MagicBook-1.37.ipa",
+          "downloadURL": "https://github.com/sparkSSY/magicbook-updates/releases/download/v1.37/MagicBook-1.37.ipa",
           "size": 3084257,
           "minOSVersion": "17.0"
         },
