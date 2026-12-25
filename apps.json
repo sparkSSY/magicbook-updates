@@ -10,21 +10,21 @@
       "tintColor": "#204F43",
       "versions": [
         {
+          "version": "1.37.02",
+          "buildVersion": "144",
+          "date": "2026-12-25",
+          "localizedDescription": "只改版本号，用于验证 AltStore 更新。",
+          "downloadURL": "https://github.com/sparkSSY/magicbook-updates/releases/download/v1.37.02/MagicBook-1.37.02.ipa",
+          "size": 3084258,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.37.01",
           "buildVersion": "143",
           "date": "2026-12-25",
           "localizedDescription": "只改版本号，用于验证 AltStore 更新。",
           "downloadURL": "https://github.com/sparkSSY/magicbook-updates/releases/download/v1.37.01/MagicBook-1.37.01.ipa",
           "size": 3084258,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "1.37",
-          "buildVersion": "142",
-          "date": "2026-12-25",
-          "localizedDescription": "仅更新版本号，用于测试 AltStore 更新；功能不变。",
-          "downloadURL": "https://github.com/sparkSSY/magicbook-updates/releases/download/v1.37/MagicBook-1.37.ipa",
-          "size": 3084257,
           "minOSVersion": "17.0"
         }
       ],
